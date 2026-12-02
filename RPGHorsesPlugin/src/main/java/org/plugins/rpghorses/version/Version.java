@@ -40,7 +40,8 @@ public enum Version {
 	v26_1_1("26.1.1", 219, "v26_1_2"),
 	v26_1_2("26.1.2", 220, "v26_1_2"),
 	v26_2("26.2", 221, "v26_2"),
-	LATEST("", 10000, "v26_2");
+	v26_3("26.3", 222, "v26_3"),
+	LATEST("", 10000, "v26_3");
 
 	private final String name;
 	private final int weight;
